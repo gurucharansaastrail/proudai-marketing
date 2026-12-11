@@ -257,11 +257,11 @@ US logistics buyers, and any customer with enterprise clients, may ask for SOC 2
 
 ## 10. Hercules battle card (researched 11 Dec 2026)
 
-Sources: hercules.app (home, pricing, docs, two case studies) and one outside article. Read on 11 Dec 2026. Their prices and rules change, so re-check before quoting anything to a prospect.
+Sources: hercules.app (home, pricing, docs, two case studies) and outside articles. Fuller notes are in competitors/hercules/. Read on 11 Dec 2026. Their prices and rules change, so re-check before quoting anything to a prospect.
 
 ### Big news first
 
-- **Hercules announced a $41M Series A on 9 Dec 2026** and says it competes with Salesforce, SAP and ServiceNow, not with hobby app builders. This comes from a competitor's blog (Totalum) citing Hercules' announcement and TechCrunch. I did not read TechCrunch or the announcement itself, so verify it. If true, expect more ads and more sales staff within months.
+- **Hercules announced a $41M Series A on 9 Dec 2026**, led by General Catalyst with a16z (about $46M raised in total). Its founder says annualized revenue went from about $1M in Jan 2026 to tens of millions in Nov 2026, and that it competes with Salesforce, SAP and ServiceNow. Source: Unite.AI report of the TechCrunch story, so secondhand. Expect more ads and more sales staff within months. Details in competitors/hercules/hercules-app-profile.md.
 - **They are going after our two verticals on purpose.** Their site features a Dutch plumbing company (100+ staff, "46 apps", replaced Exact and Visma) and a Brazilian freight company (45 employees, ~400 loads a month, replaced an agency quote of $230k and a ~$1,500/month transport-management system). They also show a construction firm, a beverage wholesaler and a law firm. These are their own stories, not audited. None of the examples I read was a US company.
 - Their message to these owners is "replace your ERP / software stack", not "digitize a work order". Expect "ERP" ads from them in the US.
 
@@ -318,7 +318,7 @@ Points that matter for a 20–200 person company:
 ### Lines to avoid
 
 - Don't say we are cheaper without a price decided and compared against the real entry cost (~$199/month + credits), not the $25 Pro price.
-- Don't say they have no security. Check their trust page and whether they have SOC 2 before making any claim. We have not.
+- Don't say they lack security or SOC 2. Their docs list SOC 2 Type 1 and GDPR, and they run a public Trust Center (trust.hercules.app). Our SOC 2 is in progress, so we have no compliance edge to claim.
 - Don't attack them by name in ads. Use the "why this plan beats a DIY AI builder" frame instead.
 
 ### Questions to ask prospects about them
@@ -329,8 +329,8 @@ Points that matter for a 20–200 person company:
 
 ### Next steps from this research
 
-1. Read the TechCrunch and Hercules Series A coverage directly to confirm the funding and the customer list.
-2. Check their trust or security page, and whether SOC 2 is mentioned.
+1. Series A: now covered by Unite.AI (secondhand). Still read TechCrunch and the Hercules announcement directly.
+2. Trust: their docs list SOC 2 Type 1 and a Trust Center exists. Confirm whether a report or badge is shown.
 3. Check G2 reviews and the Capterra rating.
 4. Do a trial: build a work order app and a proof-of-delivery app on their Free plan (non-commercial test only) and note what it takes, how many credits it burns, and what a non-technical owner would struggle with.
 5. Re-read their Meta ads every two weeks and note whether the "ERP" and "$30k quote" angles are US-targeted.

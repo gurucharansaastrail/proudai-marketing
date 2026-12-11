@@ -14,6 +14,8 @@ Go-to-market work for ProudAI.
 | File | What it is | Status |
 |---|---|---|
 | [gtm/GTM-ICP-20-200-vs-Hercules.md](gtm/GTM-ICP-20-200-vs-Hercules.md) | Current plan: ICP, channels, messaging, 30-day plan, vertical playbooks, US notes, Hercules battle card | **Current**, draft for review |
+| [competitors/hercules/](competitors/hercules/README.md) | Hercules research: profile, ads, battle card, research log. The competitor is hercules.app; hercules.ai is a different company (staffing margin protection) | Current |
+| [partners/](partners/cro-and-marketing-agencies.md) | Agency partner channel: target list (home-services and logistics marketing agencies, plus general CRO agencies), outreach drafts, demo script, tracker. **Nothing sent yet** | Draft |
 | [gtm/GTM-Personas-Channels-Messaging.md](gtm/GTM-Personas-Channels-Messaging.md) | First draft (3 Dec) written for 50–1,000 staff companies | Superseded on ICP and channels; personas and sample emails still useful |
 
 ## Open decisions
@@ -25,4 +27,4 @@ Go-to-market work for ProudAI.
 ## Notes
 
 - The Hercules research (section 10 of the current plan) comes from their public site, docs and ads read on 11 Dec 2026. Re-check prices and claims before quoting them to a prospect.
-- The Hercules funding report and code-export details came from a competitor's blog and are not yet verified.
+- Hercules funding is reported by Unite.AI (secondhand from TechCrunch). Code-export details came from a competitor's blog. See competitors/hercules/research-log.md for what is and is not verified.
